@@ -77,6 +77,10 @@ helper scripts have a `--dry-run` (Linux) and `-WhatIf` (Windows) mode, so you c
 would change before they change anything. Reports of what works on your device are very welcome in
 [Emkay's Discussions](https://github.com/emkay-voice/emkay/discussions).
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Emkay Help](https://github.com/orgs/emkay-voice/discussions/categories/emkay-help) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/emkay-kiosk/issues).
+
 ## License
 
 Apache-2.0
